@@ -82,7 +82,7 @@ A full-stack task management application built using Spring Boot.
 - Scheduled task reminders
 - MySQL database integration
 
-**Tech Stack:** Java, Spring Boot, Spring Security, JWT, MySQL, Thymeleaf, JavaScript
+## 💻 Tech Stack: Java, Spring Boot, Spring Security, JWT, MySQL, Thymeleaf, JavaScript
 
 🔗 [View Project Repository](https://github.com/iamwr786/smart-task-management)
 
@@ -95,6 +95,16 @@ A full-stack task management application built using Spring Boot.
 - Data Structures and Algorithms
 - Backend System Design
 - Generative AI with Java
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iamwr786&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iamwr786&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=iamwr786&theme=tokyonight)
 
 ---
 
